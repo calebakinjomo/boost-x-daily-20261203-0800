@@ -29,7 +29,7 @@ same account before submitting. Posts must be made Thu 2026-12-03 09:00 WAT – 
 ## Draft 4 — Felix / Claw Mart
 - Target: https://x.com/makefunai/status/2127762996738888175
 - Pool post: "MADE WITH AI: Nat Eliason (@nateliason) set up Felix (@FelixCraftAI), an AI agent with its own Stripe account. The AI agent built Claw Mart, a marketplace for agent skills, and a $29 guide, earning $14,434 on Stripe in 19 days." (Dec 1 13:53 UTC; 337 likes, 332 quotes)
-- Text: An AI agent with its own Stripe account that earned $14,434 in 19 days. The future is already here. make.fun @makefunai makefun-tundra-canteen-crescent
+- Text: An AI agent with its own Stripe account that earned $14,434 in 19 days. Agents are earning real money now. make.fun @makefunai makefun-tundra-canteen-crescent
 
 ## Fallbacks (not drafted, use only if a pick is taken/invalid)
 - 2127815299768492175 Wave AI (375 likes) — already answered by the Dec 2 entry in the Dec 2 bounty instance; usable here but prefer the fresh picks above.
