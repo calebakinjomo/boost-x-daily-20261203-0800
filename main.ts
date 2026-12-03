@@ -69,4 +69,11 @@ try {
   );
   process.exit(1);
 }
+// Confirm the copy landed byte-for-byte: a silent partial write would
+// hand the gate a truncated entry.
+const copied = readFileSync(join(OUTPUT_DIR, 'POSTS.json'));
+if (!copied.equals(readFileSync(source))) {
+  console.error('POSTS.json copy does not match the source byte-for-byte.');
+  process.exit(1);
+}
 console.log(`Wrote ${posts.length} post address(es) to ${join(OUTPUT_DIR, 'POSTS.json')}.`);
